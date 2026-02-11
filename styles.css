@@ -1,0 +1,78 @@
+
+body{
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.content{
+    border: 1px solid;
+    padding: 20px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 2px 3px 3px rgb(35, 35, 137);
+    border-radius: 2px;
+    background-color: aliceblue;
+    margin: 0 auto;
+
+}
+
+li{
+    list-style: none;
+}
+.left{
+    border: 1px solid rgb(198, 129, 26);
+    padding: 1rem;
+    margin: 1rem;
+    display: flex;
+    
+}
+.buttons{
+    display: flex;
+    margin-left: auto;
+    gap: 2px;
+    
+}
+.Edit{
+    background-color: rgb(184, 232, 10);
+    border: 1px solid;
+    border-radius: 3px;
+}
+.delete{
+    background-color: rgb(224, 96, 22);
+    border: 1px solid;
+    border-radius: 3px;
+}
+#addtask{
+    background-color: rgb(20, 20, 205);
+    border: 1px solid;
+    border-radius: 3px;
+}
+.header{
+    text-align: center;
+}
+.addtask{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 3px;
+    margin-bottom: 10px;
+}
+.search{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 3px;
+}
+.Clear{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+mark {
+    background-color: yellow;
+}
